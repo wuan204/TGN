@@ -1,0 +1,235 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="w-4/5 mx-auto mt-6">
+    <!-- SLIDER -->
+    <div class=" w-full">
+        <!-- Slide chính -->
+        <div class="lg:col-span-2 ">
+            <div class="swiper mySwiper rounded-lg shadow-lg">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="/image/slide2.webp" alt="Slide 1" class="w-full h-80 object-cover rounded-lg" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="/image/slide2.webp" alt="Slide 2" class="w-full h-80 object-cover rounded-lg" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="/image/slide2.webp" alt="Slide 3" class="w-full h-80 object-cover rounded-lg" />
+                    </div>
+                </div>
+                <div class="swiper-button-next !w-8 !h-8"></div>
+                <div class="swiper-button-prev !w-8 !h-8"></div>
+
+
+                <!-- Dots -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+
+        @* <!-- Ảnh nhỏ bên phải -->
+        <div class="flex flex-col gap-4">
+            <img src="/image/slide1.webp" alt="Banner nhỏ 1" class="rounded-lg shadow-lg" />
+            <img src="/image/slide2.webp" alt="Banner nhỏ 2" class="rounded-lg shadow-lg" />
+        </div> *@
+    </div>
+    <h2 class="text-center text-lg font-bold mt-4">BÁN CHẠY NHẤT</h2>
+    <!-- OPTIONS BÊN DƯỚI -->
+    <div class="mt-3 flex justify-center gap-12 w-15%">
+        <div class="text-center rounded-4xl">
+            <img src="image/chan-ga.jpg" class="mx-auto w-30 h-30  " style="border-radius: 50px;" />
+            <p class=" text-sm font-medium">Nệm Cao Su</p>
+        </div>
+        <div class="text-center">
+            <img src="image/chan-ga.jpg" class="mx-auto w-30 h-30 " style="border-radius: 50px;" />
+            <p class=" text-sm font-medium">Nệm lò xo</p>
+        </div>
+        <div class="text-center">
+            <img src="image/chan-ga.jpg" class="mx-auto w-30 h-30 " style="border-radius: 50px;" />
+            <p class=" text-sm font-medium">Nệm ép bông</p>
+        </div>
+        <div class="text-center">
+            <img src="image/chan-ga.jpg" class="mx-auto w-30 h-30 " style="border-radius: 50px;" />
+            <p class=" text-sm font-medium">Giường ngủ</p>
+        </div>
+        <div class="text-center">
+            <img src="image/chan-ga.jpg" class="mx-auto w-30 h-30 " style="border-radius: 50px;" />
+            <p class=" text-sm font-medium">Phụ kiện</p>
+        </div>
+
+    </div>
+
+
+    @* ---Flash sale--- *@
+    <div class=" border-1 p-4 mt-5" style="background-color: #ecc148; border-radius: 10px; width:80%; margin:auto ">
+        <!-- Header -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <!-- Bên trái: ảnh + đồng hồ -->
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <img src="/image/sale.webp" alt="Flashsale" class="h-20 w-auto " />
+
+                <div id="countdown" style="font-size: 18px; font-weight: bold; color: red; 
+                   background: #fff; padding: 5px 10px; border-radius: 5px; 
+                   display: inline-block; min-width: 160px; text-align: center;">
+                </div>
+            </div>
+
+            <!-- Bên phải: nút xem tất cả -->
+            <a href="#" style="background-color: #333; color: white; border-radius: 5px; font-size: 18px;
+               width: 20%; height: 40px; display: flex; align-items: center; justify-content: center; gap: 5px;">
+                Xem tất cả
+                <img src="https://cdn-icons-png.flaticon.com/128/9312/9312239.png"
+                    style="width:16px; height:16px; filter: brightness(0) invert(1);" />
+            </a>
+        </div>
+
+
+        <!-- Slider -->
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="swiper flashsaleSwiper">
+                <div class=" swiper-wrapper">
+                    <!--  sản phẩm -->
+                    <div class="swiper-slide bg-white rounded-lg shadow p-2 items-center"> <!-- tăng từ 20% lên 25% -->
+                        <!-- Ảnh to hơn -->
+                        <img src="/image/test.jpg" alt="Sản phẩm"
+                            class="rounded-md w-full h-[250px] object-cover mx-auto" />
+                        <div class="mt-2 text-sm text-left">
+                            <p class="line-clamp-2">Bộ chăn ga gối ELAMBO Silk & Cotton H384</p>
+                            <p class="text-red-600 font-bold">
+                                3.230.000đ
+                                <span class="line-through text-gray-400 text-xs">3.560.000đ</span>
+                            </p>
+                            <span class="text-white bg-red-500 px-2 py-0.5 rounded text-xs">-9%</span>
+                            <div class="mt-1 w-full">
+                                <div class="bg-gray-200 rounded-full h-2">
+                                    <div class="bg-orange-500 h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nút điều hướng -->
+                <div class="swiper-button-next !w-8 !h-8 bg-white rounded-full "
+                    style="--swiper-navigation-size: 20px;">
+                </div>
+                <div class="swiper-button-prev !w-8 !h-8 bg-white rounded-full "
+                    style="--swiper-navigation-size: 20px;">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Các phần khác của trang chủ -->
+<div class="mt-6 w-4/5 mx-auto">
+    <!-- Danh sách sản phẩm: flex wrap để tự xuống hàng khi cần -->
+    <div class="flex flex-wrap -mx-2">
+        <!-- Sản phẩm 1 -->
+        <div class="bg-white rounded-lg shadow p-2 flex flex-col items-center w-1/4 px-2 mb-4">
+            <img src="/image/test.jpg" alt="Sản phẩm" class="rounded-md w-full object-cover" />
+            <div class="mt-2 text-sm text-left w-full">
+                <p class="line-clamp-2">Bộ chăn ga gối ELAMBO Silk & Cotton H384</p>
+                <p class="text-red-600 font-medium">3.230.000đ</p>
+                <p class="text-white bg-red-500 px-2 py-0.5 rounded text-xs">-9%</p>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 2 -->
+        <div class="bg-white rounded-lg shadow p-2 flex flex-col items-center w-1/4 px-2 mb-4">
+            <img src="/image/test.jpg" alt="Sản phẩm" class="rounded-md w-full object-cover" />
+            <div class="mt-2 text-sm text-left w-full">
+                <p class="line-clamp-2">Sản phẩm 2</p>
+                <p class="text-red-600 font-medium">2.500.000đ</p>
+                <p class="text-white bg-red-500 px-2 py-0.5 rounded text-xs">-5%</p>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 3 -->
+        <div class="bg-white rounded-lg shadow p-2 flex flex-col items-center w-1/4 px-2 mb-4">
+            <img src="/image/test.jpg" alt="Sản phẩm" class="rounded-md w-full object-cover" />
+            <div class="mt-2 text-sm text-left w-full">
+                <p class="line-clamp-2">Sản phẩm 3</p>
+                <p class="text-red-600 font-medium">1.800.000đ</p>
+                <p class="text-white bg-red-500 px-2 py-0.5 rounded text-xs">-7%</p>
+            </div>
+        </div>
+
+        <!-- Sản phẩm 4 -->
+        <div class="bg-white rounded-lg shadow p-2 flex flex-col items-center w-1/4 px-2 mb-4">
+            <img src="/image/test.jpg" alt="Sản phẩm" class="rounded-md w-full object-cover" />
+            <div class="mt-2 text-sm text-left w-full">
+                <p class="line-clamp-2">Sản phẩm 4</p>
+                <p class="text-red-600 font-medium">3.000.000đ</p>
+                <p class="text-white bg-red-500 px-2 py-0.5 rounded text-xs">-10%</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="pagination" class="flex justify-center mt-4 gap-2"></div>
+</div>
+
+
+
+<!-- SwiperJS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    // Slider chính
+    var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        slidesPerView: 1,
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+    });
+
+    // Slider flashsale
+    var flashsaleSwiper = new Swiper(".flashsaleSwiper", {
+        slidesPerView: 4, // 👉 hiện 5 sản phẩm mỗi lần
+        spaceBetween: 30, // 👉 khoảng cách giữa các sản phẩm
+        navigation: {
+            nextEl: ".flashsaleSwiper .swiper-button-next",
+            prevEl: ".flashsaleSwiper .swiper-button-prev",
+        },
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+    });
+
+    // Thời gian đích (ví dụ: 1 giờ sau tính từ hiện tại)
+    var countDownDate = new Date().getTime() + (1 * 60 * 60 * 1000);
+
+    // Cập nhật mỗi giây
+    var x = setInterval(function () {
+        var now = new Date().getTime();
+        var distance = countDownDate - now;
+
+        // Tính giờ, phút, giây
+        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // Hiển thị
+        document.getElementById("countdown").innerHTML =
+            hours + " giờ " + minutes + " phút " + seconds + " giây ";
+
+        // Hết giờ
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("countdown").innerHTML = "Đã hết thời gian";
+        }
+    }, 1000);
+</script>
